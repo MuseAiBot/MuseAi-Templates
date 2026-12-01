@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # Muse AI Template Vault
 
 A dark, searchable library of 130 ready-to-paste prompts for turning everyday needs into useful documents, pages, and small apps.
