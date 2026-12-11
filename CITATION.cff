@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-Templates, please cite it as below."
+type: software
+title: MuseAi-Templates
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI Template Vault A dark, searchable library of 130 ready-to-paste prompts for turning everyday needs into useful documents, pages, and small apps."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-Templates"
+url: "https://museaibot.github.io/MuseAi-Templates/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
