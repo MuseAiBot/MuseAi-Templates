@@ -1,4 +1,7 @@
 <div align="center">
+
+![MuseAi-Templates](assets/hero.svg)
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=MuseAi-Templates&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="MuseAi-Templates banner" />
 # MuseAi-Templates
 > Muse AI Template Vault A dark, searchable library of 130 ready-to-paste prompts for turning everyday needs into useful documents, pages, and small apps.
