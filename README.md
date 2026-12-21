@@ -1,7 +1,5 @@
 <div align="center">
 
-![MuseAi-Templates](assets/hero.svg)
-
 
 # MuseAi-Templates
 > Muse AI Template Vault A dark, searchable library of 130 ready-to-paste prompts for turning everyday needs into useful documents, pages, and small apps.
